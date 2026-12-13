@@ -30,7 +30,7 @@ jobs:
             core.setSecret(token);
             const {owner, repo} = context.repo;
             const {data} = await github.request('POST /repos/{owner}/{repo}/pages/deployments', {
-              owner, repo, artifact_id: process.env.PAGES_ARTIFACT,
+              owner, repo, artifact_id: Number(process.env.PAGES_ARTIFACT),
               pages_build_version: context.sha, oidc_token: token
             });
             const deployment_id = data.id || data.status_url?.split('/').pop() || context.sha;
