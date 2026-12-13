@@ -93,7 +93,7 @@
       "enabled": true
     }
   ],
-  "revision": 3,
+  "revision": 4,
   "launcher": {
     "stable": {
       "url": "https://github.com/AuriXDev/Nerve-Releases/releases/download/stable-0.3.1/Nerve-Launcher-Setup-0.3.1.exe",
@@ -102,7 +102,15 @@
       "notes": "Подписанный каталог, обновления модов и лаунчера. Карточки в разделе «Больше» доступны только для просмотра."
     }
   },
-  "news": [],
+  "news": [
+    {
+      "title": "Nerve вышел на Android",
+      "date": "2026-12-13T15:17:09.245Z",
+      "text": [
+        "Теперь в Nerve можно играть в «Поле+2» на телефоне. В приложении уже есть сборки для ARM32 и ARM64. Чтобы установить Nerve, откройте раздел «Android» в лаунчере на ПК и нажмите «Показать QR-код». Подключите телефон к той же сети Wi-Fi и отсканируйте код камерой. Также можно выбрать «Сохранить APK» и перенести файл на телефон вручную."
+      ]
+    }
+  ],
   "maintenance": false,
   "android": {
     "url": "https://github.com/AuriXDev/Nerve-Releases/releases/download/android-0.2.0/Nerve.apk",
@@ -110,5 +118,5 @@
     "version": "0.2.0",
     "notes": ""
   },
-  "signature": "ZxKQWLE5ehK0sIC4M8VPAdzUZ04dyfOZvzTTLhnJ+GB65yr/E/QWuKZ1z6FPLhTHnkxbggr6AdC0RmGk5JtpCg=="
+  "signature": "QpP5DDfBI3/fzsVSg0Oiyz8YlI1ZctuEeSituqvSosPEL+finG5dwBg5751h/lZ5RMNLtXEuJqwX8VvShBwJDA=="
 }
