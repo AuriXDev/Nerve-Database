@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node verify.cjs
-      - run: mkdir public && cp catalog.json catalog.pem public/
+      - run: mkdir public && cp catalog.json catalog.pem public/ && cp -r art public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
