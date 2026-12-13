@@ -93,8 +93,15 @@
       "enabled": true
     }
   ],
-  "revision": 2,
-  "launcher": {},
+  "revision": 3,
+  "launcher": {
+    "stable": {
+      "url": "https://github.com/AuriXDev/Nerve-Releases/releases/download/stable-0.3.1/Nerve-Launcher-Setup-0.3.1.exe",
+      "sha256": "16ae018009bfeed706cef1d5e31b859c588a036d5193cfe1fb9a3cca35b7ebad",
+      "version": "0.3.1",
+      "notes": "Подписанный каталог, обновления модов и лаунчера. Карточки в разделе «Больше» доступны только для просмотра."
+    }
+  },
   "news": [],
   "maintenance": false,
   "android": {
@@ -103,5 +110,5 @@
     "version": "0.2.0",
     "notes": ""
   },
-  "signature": "IavoW5FqP0SPX9s8qid9m10VFBIQHJzI615lBoF2E2qwyJG2g6KwCXSQd2xc3XymirjGe22EknLWCH4UJtuMDQ=="
+  "signature": "ZxKQWLE5ehK0sIC4M8VPAdzUZ04dyfOZvzTTLhnJ+GB65yr/E/QWuKZ1z6FPLhTHnkxbggr6AdC0RmGk5JtpCg=="
 }
