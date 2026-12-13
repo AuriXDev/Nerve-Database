@@ -93,9 +93,15 @@
       "enabled": true
     }
   ],
-  "revision": 1,
+  "revision": 2,
   "launcher": {},
   "news": [],
   "maintenance": false,
-  "signature": "/AWNcMYq7ycgNhRAtQsbFn9qubY8S6nTSUsDb3xc4T9ZPInYCxePALuB0h7mgBVBlu1I6jXsV9KVVqrJKb8fAA=="
+  "android": {
+    "url": "https://github.com/AuriXDev/Nerve-Releases/releases/download/android-0.2.0/Nerve.apk",
+    "sha256": "513ff31ddc4b4ebe7ec1f140f5550aaef58b5c787f41c911a9dfe83611c6e67a",
+    "version": "0.2.0",
+    "notes": ""
+  },
+  "signature": "IavoW5FqP0SPX9s8qid9m10VFBIQHJzI615lBoF2E2qwyJG2g6KwCXSQd2xc3XymirjGe22EknLWCH4UJtuMDQ=="
 }
