@@ -93,13 +93,13 @@
       "enabled": true
     }
   ],
-  "revision": 9,
+  "revision": 10,
   "launcher": {
     "stable": {
-      "url": "https://github.com/AuriXDev/Nerve-Releases/releases/download/stable-0.3.1/Nerve-Launcher-Setup-0.3.1.exe",
-      "sha256": "16ae018009bfeed706cef1d5e31b859c588a036d5193cfe1fb9a3cca35b7ebad",
-      "version": "0.3.1",
-      "notes": "Подписанный каталог, обновления модов и лаунчера. Карточки в разделе «Больше» доступны только для просмотра."
+      "url": "https://github.com/AuriXDev/Nerve-Releases/releases/download/stable-0.4.0/Nerve-Launcher-Setup-0.4.0.exe",
+      "sha256": "19bb37dd6fdcf390269f2b6de05c6261adc49e6dac49d3d0d2b4f6957452393b",
+      "version": "0.4.0",
+      "notes": "Nerve Launcher 0.4.0 для Windows. В Discord отображаются логотип Nerve, название запущенной игры и таймер. Когда игра закрыта, отображается «Выбирает игру». Переключатель «Статус Discord» доступен в настройках. Вкладка Android открывается без ожидания загрузки APK и включает Nerve Mobile 0.4.0."
     }
   },
   "news": [
@@ -136,5 +136,5 @@
       "bytes": 21649478
     }
   },
-  "signature": "hEZHHaL4l9ZCk91xRm3cTHVM6Hr6HUEOLBSieRNXLHCg2ThpkRQ8FPllJVc3mvmMChSOnkSX9+XfBFOlg/g3CQ=="
+  "signature": "xZyBk6vmx7+gBsYaSWX50q3VIVyppmlfmCsc4zd2EOxDZbmMo/O2Hx6TckfErxk6i5RBOq28y0cgdT7OJOyZDg=="
 }
