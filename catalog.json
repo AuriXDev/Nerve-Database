@@ -93,7 +93,7 @@
       "enabled": true
     }
   ],
-  "revision": 7,
+  "revision": 8,
   "launcher": {
     "stable": {
       "url": "https://github.com/AuriXDev/Nerve-Releases/releases/download/stable-0.3.1/Nerve-Launcher-Setup-0.3.1.exe",
@@ -128,13 +128,13 @@
       "bytes": 25688227
     },
     "pole32": {
-      "url": "https://github.com/AuriXDev/Nerve-Releases/releases/download/pole32-39.0.0/Nerve-Pole2-v39-arm32.apk",
-      "sha256": "46bf0c6ac7736be163d38fe5d2e59797b19caec489b7a83c5910253a9f15a047",
-      "version": "39.0.0",
-      "notes": "Nerve Pole+2 ARM32 v39. Существующая сборка.",
-      "revision": 39,
-      "bytes": 21694534
+      "url": "https://github.com/AuriXDev/Nerve-Releases/releases/download/pole32-40.0.0/Nerve-Pole2-v40-arm32.apk",
+      "sha256": "9e949353e6849fc505b9f61614b82c52ec90a5a4e065c8660b4da3ae904bc679",
+      "version": "40.0.0",
+      "notes": "Nerve Pole+2 ARM32 v40.",
+      "revision": 40,
+      "bytes": 21649478
     }
   },
-  "signature": "XPR+m9VbdUIGHauHk0mXUmDqUSCebFlQYiKUwz+fQC9uEFNAUh86bDbCSRC/BNjLxiL7tME7M5TswVa3I6kSCA=="
+  "signature": "DaFw9nywDiAZbi7l3fmLq+fsJyqisBtbJ7A81TI54pgwcMflgSmEvXWMP2JoK6yZJ7pyLRzeMCT9JhlGgLsbCg=="
 }
